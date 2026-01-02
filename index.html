@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Treact</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/96c6b486e5.js" crossorigin="anonymous"></script>
+    <script src="index.js"></script>
+</head>
+<body>
+    <div class="row">
+        <nav class="nav__row">
+            <figure class="nav__logo">
+                <img src="./assets/logo.2c489fc453a1783cbadacf914efa3df6.svg" class="nav__logo--img" alt="">
+                <h3 class="nav__logo--name">Treact</h3>
+            </figure>
+            <div class="nav__container">
+                <ul class="nav__links">
+                    <li class="nav__link"><a href="#" class="link__hover-effect">About</a></li>
+                    <li class="nav__link"><a href="#" class="link__hover-effect">Blog</a></li>
+                    <li class="nav__link"><a href="#" class="link__hover-effect">Pricing</a></li>
+                    <li class="nav__link"><a href="#" class="link__hover-effect">Contact us</a></li>
+                </ul>
+                <ul class="nav__login">
+                    <li class="nav__link"><a href="#" class="link__hover-effect">Login</a></li>
+                    <li><button class="nav__login--button">Sign Up</button></li>
+                </ul>
+            </div>
+            <button class="btn__menu" onclick="openMenu()">
+                    <i class="fa-solid fa-bars btn__menu--icon"></i>
+            </button>
+            <div class="menu__backdrop">
+                <button class="btn__menu btn__menu--close" onclick="closeMenu()">
+                    <i class="fa-solid fa-x"></i>
+                </button>
+                <div class="nav__container--backdrop">
+                    <ul class="nav__links--backdrop">
+                        <li class="nav__link--backdrop"><a href="#" class="link__hover-effect" onclick="closeMenu()">About</a></li>
+                        <li class="nav__link--backdrop"><a href="#" class="link__hover-effect" onclick="closeMenu()">Blog</a></li>
+                        <li class="nav__link--backdrop"><a href="#" class="link__hover-effect" onclick="closeMenu()">Pricing</a></li>
+                        <li class="nav__link--backdrop"><a href="#" class="link__hover-effect" onclick="closeMenu()">Contact us</a></li>
+                    </ul>
+                    <ul class="nav__login--backdrop">
+                        <li class="nav__link--backdrop"><a href="#" class="link__hover-effect" onclick="closeMenu()">Login</a></li>
+                        <li class="login__button--backdrop nav__login--button" onclick="closeMenu()">Sign Up</li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </div>
+
+    <main>
+        <div class="row" id="intro">
+            <div class="intro__description">
+                <h1 class="intro__description--title">Beautiful React Templates <span class="purple">for you.</span></h1>
+                <p class="intro__description--para">Our templates are easy to setup, understand and customize. Fully modular components with a variety of pages and components.</p>
+                <div class="container__input">
+                    <input type="email" placeholder="Your E-mail Address" class="intro__description--input">
+                    <button class="nav__login--button intro__description--button">Get Started</button>
+                </div>
+                <figure class="intro__customers">
+                    <h5 class="intro__customers--header">OUR TRUSTED CUSTOMERS</h5>
+                    <img src="./assets/customers-logo-strip.680ac7c2e8ae28161d2c.png" class="intro__customers--img" alt="">
+                </figure>
+            </div>
+            <figure class="intro__graphic">
+                <img src="./assets/design-illustration-2.6da6a00b20c07c4a9b65d1870679e1b8.svg" class="intro__graphic--img" alt="">
+            </figure>
+        </div>
+
+        <div class="container">
+            <div class="row" id="features">
+                <div class="features__description">
+                    <h4 class="features__description--header">FEATURES</h4>
+                    <h1 class="features__description--title">We have Amazing <span class="purple features__description--title">Service.</span></h1>
+                    <p class="features__description--para">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                </div>
+                <div class="services">
+                    <div class="service">
+                        <figure class="service__icon--wrapper">
+                            <img src="./assets/shield-icon.daefe14b320b14fbd9cbd18908ac93ec.svg" class="service__icon" alt="">
+                        </figure>
+                        <div class="service__description">
+                            <h3 class="service__title">Secure</h3>
+                            <p class="service__para">Lorem ipsum donor amet siti ceali ut enim ad minim veniam, quis nostrud.</p>
+                        </div>
+                    </div>
+                    <div class="service">
+                        <figure class="service__icon--wrapper">
+                            <img src="./assets/support-icon.f9253ffa8cb6ffde5bbaa05eb5136375.svg" class="service__icon" alt="">
+                        </figure>
+                        <div class="service__description">
+                            <h3 class="service__title">24/7 Support</h3>
+                            <p class="service__para">Lorem ipsum donor amet siti ceali ut enim ad minim veniam, quis nostrud.</p>
+                        </div>
+                    </div>
+                    <div class="service">
+                        <figure class="service__icon--wrapper">
+                            <img src="./assets/customize-icon.367468c90fd796009b97fbfba67b2c6a.svg" class="service__icon" alt="">
+                        </figure>
+                        <div class="service__description">
+                            <h3 class="service__title">Customizable</h3>
+                            <p class="service__para">Lorem ipsum donor amet siti ceali ut enim ad minim veniam, quis nostrud.</p>
+                        </div>
+                    </div>
+                    <div class="service">
+                        <figure class="service__icon--wrapper">
+                            <img src="./assets/reliable-icon.1367510a8f0a1bec76dc425d25f92f43.svg" class="service__icon" alt="">
+                        </figure>
+                        <div class="service__description">
+                            <h3 class="service__title">Reliable</h3>
+                            <p class="service__para">Lorem ipsum donor amet siti ceali ut enim ad minim veniam, quis nostrud.</p>
+                        </div>
+                    </div>
+                    <div class="service">
+                        <figure class="service__icon--wrapper">
+                            <img src="./assets/fast-icon.dbb971a73d4805d2fc3bcdacdb55beba.svg" class="service__icon" alt="">
+                        </figure>
+                        <div class="service__description">
+                            <h3 class="service__title">Fast</h3>
+                            <p class="service__para">Lorem ipsum donor amet siti ceali ut enim ad minim veniam, quis nostrud.</p>
+                        </div>
+                    </div>
+                    <div class="service">
+                        <figure class="service__icon--wrapper">
+                            <img src="./assets/simple-icon.673b7e1750b2a4ef32907fc164828d00.svg" class="service__icon" alt="">
+                        </figure>
+                        <div class="service__description">
+                            <h3 class="service__title">Easy</h3>
+                            <p class="service__para">Lorem ipsum donor amet siti ceali ut enim ad minim veniam, quis nostrud.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row" id="quality-work">
+            <div class="quality-work__description">
+                <h4 class="features__description--header">QUALITY WORK</h4>
+                <h1 class="quality-work__description--title">Designed & Developed by <span class="quality-work__description--title purple">Professionals.</span></h1>
+                <p class="intro__description--para">Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim quam cupiditate commodi qui excepturi laborum adipisci officiis, corporis possimus. Reiciendis?</p>
+                <button class="nav__login--button quality-work__description--button">Learn More</button>
+            </div>
+            <figure class="quality-work__img--wrapper">
+                <img src="./assets/hero-screenshot-1.40a097b525c2f8c9808e.png" class="quality-work__img" alt="">
+            </figure>
+        </div>
+
+        <div class="row" id="steps">
+            <figure class="quality-work__img--wrapper">
+                <img src="./assets/hero-screenshot-2.241aac1fbc66db29d873.png" class="quality-work__img alt=">
+            </figure>
+            <div class="quality-work__description steps__margin">
+                <h4 class="features__description--header">STEPS</h4>
+                <h1 class="quality-work__description--title">Easy to <span class="quality-work__description--title purple">Get Started.</span></h1>
+                <div class="steps__wrapper">
+                    <div class="step">
+                        <h2 class="step__number">01</h2>
+                        <div class="step__description">
+                            <h4 class="step__description--title">Register</h4>
+                            <p class="step__description--para">Create an account with us using Google or Facebook.</p>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <h2 class="step__number">02</h2>
+                        <div class="step__description">
+                            <h4 class="step__description--title">Download</h4>
+                            <p class="step__description--para">Browse and Download the template that you like from the marketplace.</p>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <h2 class="step__number">03</h2>
+                        <div class="step__description">
+                            <h4 class="step__description--title">Run</h4>
+                            <p class="step__description--para">Follow the instructions to setup and customize the template to your needs.</p>
+                        </div>
+                </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row" id="pricing">
+            <div class="features__description">
+                <h4 class="features__description--header">PRICING</h4>
+                <h1 class="quality-work__description--title">Reasonable & Flexible <span class="quality-work__description--title purple">Plans</span></h1>
+                <p class="features__description--para">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+            </div>
+            <div class="plans">
+                <div class="plan plan--personal">
+                    <div class="plan__stripe"></div>
+                    <div class="plan__top">
+                        <h4 class="plan__top--title">PERSONAL</h4>
+                        <h1 class="plan__top--price">$17.99</h1>
+                        <h5 class="plan__top--monthly">MONTHLY</h5>
+                    </div>
+                    <div class="plan__middle">
+                        <h4 class="plan__middle--title">For Individuals</h4>
+                        <ul class="plan__middle--lists">
+                            <li class="plan__middle--list">30 Templates</li>
+                            <li class="plan__middle--list">7 Landing Pages</li>
+                            <li class="plan__middle--list">12 internal Pages</li>
+                            <li class="plan__middle--list">Basic Assistance</li>
+                        </ul>
+                    </div>
+                    <div class="plan__bottom">
+                        <button class="plan__bottom--button" id="personal__button">BUY NOW</button>
+                    </div>
+                </div>
+                <div class="plan plan--business">
+                    <div class="plan__top plan__top--business">
+                        <h4 class="plan__top--title" id="color--white">BUSINESS</h4>
+                        <h1 class="plan__top--price" id="color--white">$37.99</h1>
+                        <h5 class="plan__top--monthly" id="color--white">MONTHLY</h5>
+                    </div>
+                    <div class="plan__middle plan__middle--business">
+                        <h4 class="plan__middle--title" id="color--white">For Small Business</h4>
+                        <ul class="plan__middle--lists">
+                            <li class="plan__middle--list" id="color--white">60 Templates</li>
+                            <li class="plan__middle--list" id="color--white">15 Landing Pages</li>
+                            <li class="plan__middle--list" id="color--white">22 Internal Pages</li>
+                            <li class="plan__middle--list" id="color--white">Priority Assistance</li>
+                        </ul>
+                    </div>
+                    <div class="plan__bottom plan__bottom--business">
+                        <button class="plan__bottom--button">BUY NOW</button>
+                    </div>
+                </div>
+                <div class="plan plan--enterprise">
+                    <div class="plan__stripe plan__stripe--enterprise"></div>
+                    <div class="plan__top">
+                        <h4 class="plan__top--title">ENTERPRISE</h4>
+                        <h1 class="plan__top--price">$57.99</h1>
+                        <h5 class="plan__top--monthly">MONTHLY</h5>
+                    </div>
+                    <div class="plan__middle">
+                        <h4 class="plan__middle--title">For Large Companies</h4>
+                        <ul class="plan__middle--lists">
+                            <li class="plan__middle--list">90 Templates</li>
+                            <li class="plan__middle--list">27 Landing Pages</li>
+                            <li class="plan__middle--list">37 Internal Pages</li>
+                            <li class="plan__middle--list">Personal Assistance</li>
+                        </ul>
+                    </div>
+                    <div class="plan__bottom">
+                        <button class="plan__bottom--button" id="enterprise__button">BUY NOW</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="row" id="footer">
+            <div class="links">
+                <div class="link">
+                    <h4 class="footer__link--title">MAIN</h4>
+                    <a class="link__hover-effect--white footer__link" href="#">Blog</a>
+                    <a class="link__hover-effect--white footer__link" href="#">FAQs</a>
+                    <a class="link__hover-effect--white footer__link" href="#">Support</a>
+                    <a class="link__hover-effect--white footer__link" href="#">About Us</a>
+                </div>
+                <div class="link">
+                    <h4 class="footer__link--title">PRODUCT</h4>
+                    <a class="link__hover-effect--white footer__link" href="#">Log In</a>
+                    <a class="link__hover-effect--white footer__link" href="#">Personal</a>
+                    <a class="link__hover-effect--white footer__link" href="#">Business</a>
+                    <a class="link__hover-effect--white footer__link" href="#">Team</a>
+                </div>
+                <div class="link">
+                    <h4 class="footer__link--title">PRESS</h4>
+                    <a class="link__hover-effect--white footer__link" href="#">Logos</a>
+                    <a class="link__hover-effect--white footer__link" href="#">Events</a>
+                    <a class="link__hover-effect--white footer__link" href="#">Stories</a>
+                    <a class="link__hover-effect--white footer__link" href="#">Office</a>
+                </div>
+                <div class="link">
+                    <h4 class="footer__link--title">TEAM</h4>
+                    <a class="link__hover-effect--white footer__link" href="#">Career</a>
+                    <a class="link__hover-effect--white footer__link" href="#">Founders</a>
+                    <a class="link__hover-effect--white footer__link" href="#">Culture</a>
+                    <a class="link__hover-effect--white footer__link" href="#">Onboarding</a>
+                </div>
+                <div class="link">
+                    <h4 class="footer__link--title">LEGAL</h4>
+                    <a class="link__hover-effect--white footer__link" href="#">GDPR</a>
+                    <a class="link__hover-effect--white footer__link" href="#">Privacy Policy</a>
+                    <a class="link__hover-effect--white footer__link" href="#">Terms of Service</a>
+                    <a class="link__hover-effect--white footer__link" href="#">Disclaimer</a>
+                </div>
+            </div>
+            <div class="footer__divider"></div>
+            <div class="footer__info">
+                <div class="footer__logo--container">
+                    <figure class="footer__logo--wrapper">
+                        <img class="footer__logo--img" src="./assets/logo-light.d9a5d1b5be5ea077b26864fdfc2e96a4.svg" alt="">
+                    </figure>
+                    <h3 class="footer__logo--word">Treact Inc.</h3>
+                </div>
+                <p class="footer__copyright">© 2025 Treact Inc. All Rights Reserved.</p>
+                <div class="footer__icons">
+                    <a class="footer__icon--link" href="#"><i class="fa-brands fa-facebook-f footer__icon"></i></a>
+                    <a class="footer__icon--link" href="#"><i class="fa-brands fa-x-twitter footer__icon"></i></a>
+                    <a class="footer__icon--link" href="#"><i class="fa-brands fa-youtube footer__icon"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
